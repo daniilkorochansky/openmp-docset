@@ -684,7 +684,7 @@ def _load_markdown_renderer():
         )
     return markdown.Markdown(
         extensions=["fenced_code", "tables", "codehilite", "toc", "sane_lists", "attr_list", "md_in_html"],
-        extension_configs={"toc": {"slugify": github_slugify, "permalink": True}},
+        extension_configs={"toc": {"slugify": github_slugify, "permalink": False}},
         output_format="html5",
     )
 
